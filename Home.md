@@ -29,5 +29,6 @@ The network consists of 4 floors with 3 office on each floor with:
 ![Network Topology](https://github.com/mcnentom/Enterprize-network/blob/main/Bank%20Enterprize.jpg)
 
 This repo has the project file 
-![Network File]()
+![Network File](https://github.com/mcnentom/Enterprize-network/blob/main/Enterprize%20network.pkt)
+## IP Addressing Sheme
 
