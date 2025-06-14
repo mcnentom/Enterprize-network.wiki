@@ -27,7 +27,7 @@ The network consists of 4 floors with 3 office on each floor with:
 * 1 ASA firewall.
 * IP phones,Access points and PCs.
 ## Topology
-![Network Topology](https://github.com/mcnentom/Enterprize-network/blob/main/Bank%20Enterprize.jpg)
+![Network Topology](https://github.com/mcnentom/Enterprize-network/blob/main/Enterprize%20Network.jpg)
 
 This repo has the project file 
 [Network File](https://github.com/mcnentom/Enterprize-network/blob/main/Enterprize%20network.pkt)
