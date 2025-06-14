@@ -9,6 +9,7 @@ The covers a design of an enterprize that deals in Banking and Insurance. The pr
 * IP telephony.
 * DHCP,DNS,NTP and FTP server configurations.
 * Email and Http services
+* NAT
 ## Objectives
 1. Ensure inter-floor communications using routing.
 2. Secure the  network using the ASA firewall.
@@ -256,6 +257,28 @@ For HTTP:
 1. Enter the URL as in the DNS server and when you click go or enter the info in the index.html file should be rendered.
  
 
+## NAT
+* _int gig1/1_
+* _ip add 20.20.20.1 255.255.255.252_
+* _nameif INSIDE_
+* _security-level 100_
+* _exit_
+* _int gig1/2_
+* _ip add 30.30.30.1 255.255.255.252_
+* _nameif OUTSIDE_
+* _security-level 0_
+* _exit_
+* _router ospf 20_
+* _router-id 9.9.9.9_
+* _network 30.30.30.0 255.255.255.252 area 0_
+* _network 20.20.20.0 255.255.255.252 area 0_
+* _exit_
+* _route OUTSIDE 0.0.0.0 0.0.0.0 30.30.30.2_
+* _object network INSIDE-OUT_
+* _subnet 20.20.20.0 255.255.255.252_
+* _nat (INSIDE,OUTSIDE) dynamic interface_
+* _exit_
+* _wr mem_
 
 
 
