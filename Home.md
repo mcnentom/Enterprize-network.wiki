@@ -1,6 +1,6 @@
 Welcome to the Enterprize-network wiki!
 # Project Overview
-The covers a design of an enterprize that deals in Banking and Insurance. The project implements multi-floor network with:
+This covers a design of an enterprize that deals in Banking and Insurance. The project implements multi-floor network with:
 * Hostname,Vty,line console and basic login passwords.
 * Secure shell implementation for remote login.
 * Vlan segmentation,trunking,port security and inter-vlan routing.
